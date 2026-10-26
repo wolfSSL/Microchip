@@ -1,25 +1,20 @@
 # wolfSSL Products for Microchip
 
-This repository contains commercially licensed wolfSSL product code solely for
-use with the Microchip silicon products and/or development tools with which
-our wolfSSL products are integrated.
+This repository previously contained commercially licensed wolfSSL product code
+solely for use with the Microchip silicon products and/or development tools
+with which our wolfSSL products are integrated.
 
-This code is only properly licensed when following the license terms in the
-license file included in the root of this repository:
+The commercial product code has been migrated to the following wolfSSL GitHub
+repositories. This repository will no longer be maintained, and users should
+migrate to the following new repositories for continued support and updates.
 
-[LICENSE\_WOLFSSL\_MICROCHIP\_v12052025.txt](LICENSE_WOLFSSL_MICROCHIP_v12052025.txt)
-
-### Library Version Information
-
-This repository currently contains the following wolfSSL product versions.
-
-|Product|Version|Notes|
-|:--|:--|:--|
-|wolfBoot|2.9.0 stable|Latest release of wolfBoot|
-|wolfHSM|1.4.0 stable|Latest release of wolfMQTT|
-|wolfMQTT|2.1.0 stable|Latest release of wolfMQTT|
-|wolfSSH|1.5.0 stable|Latest release of wolfSSH|
-|wolfSSL|5.9.2 stable|Latest release of wolfSSL|
+|Product|Product Repository|
+|:--|:--|
+|wolfSSL|[Microchip-wolfssl](https://github.com/wolfSSL/Microchip-wolfssl)|
+|wolfSSH|[Microchip-wolfssh](https://github.com/wolfSSL/Microchip-wolfssh)|
+|wolfMQTT|[Microchip-wolfmqtt](https://github.com/wolfSSL/Microchip-wolfmqtt)|
+|wolfBoot|[Microchip-wolfboot](https://github.com/wolfSSL/Microchip-wolfboot)|
+|wolfHSM|[Microchip-wolfhsm](https://github.com/wolfSSL/Microchip-wolfhsm)|
 
 ## Product Descriptions and Details
 
@@ -28,11 +23,11 @@ pages for each product included here.
 
 |Product|Product Page|
 |:--|:--|
+|wolfSSL|[wolfSSL Product Page](https://www.wolfssl.com/products/wolfssl/)|
+|wolfSSH|[wolfSSH Product Page](https://www.wolfssl.com/products/wolfssh/)|
+|wolfMQTT|[wolfMQTT Product Page](https://www.wolfssl.com/products/wolfmqtt/)|
 |wolfBoot|[wolfBoot Product Page](https://www.wolfssl.com/products/wolfboot/)|
 |wolfHSM|[wolfHSM Product Page](https://www.wolfssl.com/products/wolfhsm/)|
-|wolfMQTT|[wolfMQTT Product Page](https://www.wolfssl.com/products/wolfmqtt/)|
-|wolfSSH|[wolfSSH Product Page](https://www.wolfssl.com/products/wolfssh/)|
-|wolfSSL|[wolfSSL Product Page](https://www.wolfssl.com/products/wolfssl/)|
 
 ## wolfSSL Product Manuals
 
@@ -41,11 +36,11 @@ product manuals.
 
 |Product|Manual Link|
 |:--|:--|
+|wolfSSL|[wolfSSL Manual](https://www.wolfssl.com/documentation/manuals/wolfssl/)|
+|wolfSSH|[wolfSSH Manual](https://www.wolfssl.com/documentation/manuals/wolfssh/)|
+|wolfMQTT|[wolfMQTT Manual](https://www.wolfssl.com/documentation/manuals/wolfmqtt/)|
 |wolfBoot|[wolfBoot Manual](https://www.wolfssl.com/documentation/manuals/wolfboot/)|
 |wolfHSM|[wolfHSM Manual](https://www.wolfssl.com/documentation/manuals/wolfhsm/)|
-|wolfMQTT|[wolfMQTT Manual](https://www.wolfssl.com/documentation/manuals/wolfmqtt/)|
-|wolfSSH|[wolfSSH Manual](https://www.wolfssl.com/documentation/manuals/wolfssh/)|
-|wolfSSL|[wolfSSL Manual](https://www.wolfssl.com/documentation/manuals/wolfssl/)|
 
 ## Additional wolfSSL Microchip Examples to Explore
 
